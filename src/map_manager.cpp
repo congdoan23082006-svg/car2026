@@ -87,7 +87,7 @@ void map_load_defaults(void) {
     s_maps[4].wps[8]  = { .start_ticks = 7500,  .target_speed = 150, .action = ACTION_NORMAL };
     s_maps[4].wps[9]  = { .start_ticks = 10912, .target_speed = 120, .action = ACTION_NORMAL };
     s_maps[4].wps[10] = { .start_ticks = 11707, .target_speed = 160, .action = ACTION_NORMAL };
-    s_maps[4].wps[11] = { .start_ticks = 15057, .target_speed = 225, .action = ACTION_NORMAL };
+    s_maps[4].wps[11] = { .start_ticks = 15000, .target_speed = 225, .action = ACTION_NORMAL };
 }
 
 void map_manager_init(void) {
@@ -177,7 +177,7 @@ bool map_load_from_flash(void) {
         s_maps[4].wps[8]  = { .start_ticks = 7500,  .target_speed = 150, .action = ACTION_NORMAL };
         s_maps[4].wps[9]  = { .start_ticks = 10912, .target_speed = 120, .action = ACTION_NORMAL };
         s_maps[4].wps[10] = { .start_ticks = 11707, .target_speed = 160, .action = ACTION_NORMAL };
-        s_maps[4].wps[11] = { .start_ticks = 15057, .target_speed = 225, .action = ACTION_NORMAL };
+        s_maps[4].wps[11] = { .start_ticks = 15000, .target_speed = 225, .action = ACTION_NORMAL };
     } else {
         prefs.end();
         return false;

@@ -282,8 +282,8 @@ void setup() {
     encoder_init();
     map_manager_init();
 
-    // 3. Khởi tạo bộ điều khiển PID chuẩn người dùng đã test (Kp=2.0, Ki=0.0, Kd=20.0, baseSpeed=110)
-    pid_init(2.0f, 0.0f, 20.0f, 110);
+    // 3. Khởi tạo bộ điều khiển PID chuẩn người dùng đã test (Kp=2.0, Ki=0.0, Kd=25.0, baseSpeed=110)
+    pid_init(2.0f, 0.0f, 25.0f, 110);
 
     // 4. Khởi tạo BLE Server với tên nhận diện
     ble_init("RACECAR_16SEN");

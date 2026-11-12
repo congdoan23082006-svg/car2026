@@ -12,15 +12,15 @@ static const float SENSOR_WEIGHTS[N_SENSORS] = {
       5.0f,  15.0f,  25.0f,  35.0f,  45.0f,  55.0f,  65.0f,  75.0f  // 8 mắt phải (8..15)
 };
 
-// Cấu hình PID chuẩn người dùng đã test chạy ngon: Kp=2.0, Ki=0.0, Kd=20.0, baseSpeed=110, turnSpeed=130
+// Cấu hình PID chuẩn người dùng đã test chạy ngon: Kp=2.0, Ki=0.0, Kd=25.0, baseSpeed=110, turnSpeed=135
 static PID_Config_t pidConfig = {
     .Kp = 2.0f,
     .Ki = 0.0f,
-    .Kd = 20.0f,
+    .Kd = 25.0f,
     .baseSpeed = 110,
     .maxSpeed = 255,
     .minSpeed = -25,   // Khóa đảo chiều gắt: Bánh trong chỉ hãm nhẹ (-25), giữ dính lốp sàn, triệt tiêu 100% lắc đuôi
-    .turnSpeed = 130
+    .turnSpeed = 135
 };
 
 static bool autoMode = false;
